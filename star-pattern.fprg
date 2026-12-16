@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="star-pattern"/>
+        <attribute name="authors" value="Ibragimov-Shaxrom"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 10:00:24 "/>
+        <attribute name="created" value="SWJyYWdpbW92LVNoYXhyb207UEMtMDM7MjAyNi0xMi0xNjsiMDk6NDc6MTEgIjszMTk5"/>
+        <attribute name="edited" value="SWJyYWdpbW92LVNoYXhyb207UEMtMDM7MjAyNi0xMi0xNjsiMTA6MDA6MjQgIjsxOzMyOTI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="shape" type="Integer" array="False" size=""/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="j" type="Integer" array="False" size=""/>
+            <declare name="line" type="String" array="False" size=""/>
+            <input variable="shape"/>
+            <input variable="n"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <assign variable="line" expression="&quot;&quot;"/>
+                <for variable="j" start="1" end="n" direction="inc" step="1">
+                    <assign variable="line" expression="line &amp;&quot;*&quot;"/>
+                </for>
+                <output expression="line" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
