@@ -4,9 +4,9 @@
         <attribute name="name" value="star-pattern"/>
         <attribute name="authors" value="Ibragimov-Shaxrom"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 10:20:13 "/>
+        <attribute name="saved" value="2026-12-16 10:37:13 "/>
         <attribute name="created" value="SWJyYWdpbW92LVNoYXhyb207UEMtMDM7MjAyNi0xMi0xNjsiMDk6NDc6MTEgIjszMTk5"/>
-        <attribute name="edited" value="SWJyYWdpbW92LVNoYXhyb207UEMtMDM7MjAyNi0xMi0xNjsiMTA6MjA6MTMgIjsyOzMyOTM="/>
+        <attribute name="edited" value="SWJyYWdpbW92LVNoYXhyb207UEMtMDM7MjAyNi0xMi0xNjsiMTA6Mzc6MTMgIjszOzMzMDI="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -47,7 +47,47 @@
                                 <output expression="line" newline="True"/>
                             </for>
                         </then>
-                        <else/>
+                        <else>
+                            <if expression="shape==3">
+                                <then>
+                                    <for variable="i" start="1" end="n" direction="inc" step="1">
+                                        <assign variable="line" expression="&quot;&quot;"/>
+                                        <for variable="j" start="1" end="n-i" direction="inc" step="1">
+                                            <assign variable="line" expression="line &amp;&quot; &quot;"/>
+                                        </for>
+                                        <for variable="j" start="1" end="2*i-1" direction="inc" step="1">
+                                            <assign variable="line" expression="line &amp;&quot;*&quot;"/>
+                                        </for>
+                                        <output expression="line" newline="True"/>
+                                    </for>
+                                </then>
+                                <else>
+                                    <if expression="shape==4">
+                                        <then>
+                                            <for variable="i" start="1" end="n" direction="inc" step="1">
+                                                <if expression="i==1 or i ==n">
+                                                    <then>
+                                                        <assign variable="line" expression="&quot;&quot;"/>
+                                                        <for variable="j" start="1" end="n" direction="inc" step="1">
+                                                            <assign variable="line" expression="line &amp;&quot;*&quot;"/>
+                                                        </for>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="line" expression="&quot;*&quot;"/>
+                                                        <for variable="j" start="1" end="n" direction="inc" step="1">
+                                                            <assign variable="line" expression="line &amp;&quot;  &quot;"/>
+                                                        </for>
+                                                        <assign variable="line" expression="&quot;*&quot;"/>
+                                                    </else>
+                                                </if>
+                                                <output expression="line" newline="True"/>
+                                            </for>
+                                        </then>
+                                        <else/>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
                     </if>
                 </else>
             </if>
