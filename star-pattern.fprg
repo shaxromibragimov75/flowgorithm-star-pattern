@@ -4,10 +4,10 @@
         <attribute name="name" value="star-pattern"/>
         <attribute name="authors" value="Ibragimov-Shaxrom"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-18 10:25:19 "/>
+        <attribute name="saved" value="2026-12-21 10:02:58 "/>
         <attribute name="created" value="SWJyYWdpbW92LVNoYXhyb207UEMtMDM7MjAyNi0xMi0xNjsiMDk6NDc6MTEgIjszMTk5"/>
-        <attribute name="edited" value="SWJyYWdpbW92LVNoYXhyb207UEMtMDM7MjAyNi0xMi0xNjsiMTA6Mzc6MTMgIjszOzMzMDI="/>
         <attribute name="edited" value="SWJyYWdpbW92LVNoYXhyb207UEMtMDI7MjAyNi0xMi0xODsiMTA6MjU6MTkgIjsxOzMzMDQ="/>
+        <attribute name="edited" value="SWJyYWdpbW92LVNoYXhyb207UEMtMDM7MjAyNi0xMi0yMTsiMTA6MDI6NTggIjs0OzMzMDA="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -75,7 +75,7 @@
                                                     </then>
                                                     <else>
                                                         <assign variable="line" expression="&quot;*&quot;"/>
-                                                        <for variable="j" start="1" end="n" direction="inc" step="1">
+                                                        <for variable="j" start="1" end="n-2" direction="inc" step="1">
                                                             <assign variable="line" expression="line &amp;&quot; &quot;"/>
                                                         </for>
                                                         <assign variable="line" expression="line &amp;&quot;*&quot;"/>
